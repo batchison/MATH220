@@ -1,0 +1,24 @@
+<?xml version='1.0' encoding='utf-8'?>
+<pretext xml:lang="en-US" xmlns:xi="http://www.w3.org/2001/XInclude">
+
+  <docinfo>
+    <brandlogo url="https://www.framingham.edu/academics/colleges/college-science-technology-engineering-mathematics/mathematics" source="FSU__Shield_Full_Color.png" shortdescription="image of interlocking rams horns inside of a shield"/>
+
+    <document-id>atchison_math123_S27</document-id>
+
+    <macros>\newcommand{\foo}{b^{ar}}</macros>
+    <latex-image-preamble>\usepackage{tikz}</latex-image-preamble>
+  </docinfo>
+
+  <article xml:id="MATH123_S27">
+    <title>MATH 123 Introduction to Functions</title>
+    <subtitle>Spring 2027 Semester</subtitle>
+      <xi:include href="./ch_essentials.ptx" />
+      <xi:include href="./ch_essentials_2.ptx" />
+      <xi:include href="./ch_grading.ptx" />
+      <xi:include href="./nace.ptx" />
+      <xi:include href="./ch_additional_information.ptx" />
+      <xi:include href="./past_quizzes.ptx" />
+    </article>
+
+</pretext>
